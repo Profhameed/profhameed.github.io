@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- VimMail: an envelope whose flap is a V in cancel ink (the V of vim), with vim's block cursor
+       waiting under it in warm ink, on a Board tile with a Rule-two edge.
+       Straight edges sit on a 16-unit grid, so they land on whole pixels at 32, 48, 64, 128 and 256 px
+       (at 32: a 2 px frame and a 4 x 6 px cursor). Drawn for 32 px and up; tools/icons/app-small.svg
+       is the pixel-snapped cut for 16 to 24 px. -->
+  <defs>
+    <clipPath id="inside"><rect x="48" y="64" width="160" height="128"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="#0f1115"/>
+  <rect x="10" y="10" width="236" height="236" rx="50" fill="none" stroke="#333944" stroke-width="4"/>
+  <rect x="40" y="56" width="176" height="144" rx="8" fill="#1b1f26" stroke="#e6e2d8" stroke-width="16"/>
+  <path d="M40 54 128 104 216 54" fill="none" stroke="#8e9bff" stroke-width="20" stroke-linejoin="round" clip-path="url(#inside)"/>
+  <rect x="112" y="128" width="32" height="48" fill="#e6e2d8"/>
+</svg>
